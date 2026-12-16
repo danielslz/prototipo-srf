@@ -117,6 +117,8 @@ function criarBanco() {
         mensagens: [{ id: 3, autor: 2, texto: "Silent Harbor é a escolha da semana." }] },
       { id: 3, nome: "Terror e Pipoca", dono: 3, membros: [3, 4], filmeSemana: 8,
         candidatos: [13, 8], votos: {}, mensagens: [] },
+      { id: 4, nome: "Cinema Nacional", dono: 4, membros: [3, 4], filmeSemana: 14,
+        candidatos: [14, 10], votos: {}, mensagens: [{ id: 4, autor: 4, texto: "Quem topa uma sessão com Last Light Over Rio?" }] },
     ],
     eventos: [],
   };
